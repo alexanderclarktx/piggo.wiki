@@ -36,7 +36,7 @@ return MyClass -- export class table, only callable method is MyClass.new
 
 ### pseudo inheritance
 
-some classes are written using pseudo inheritance (see [Minion.lua](./character/Minion.lua) and [ICharacter.lua](./character/ICharacter.lua))
+some classes are written using pseudo inheritance (see [Minion.lua](https://github.com/Scryfish/moba-project/blob/master/src/character/Minion.lua) and [ICharacter.lua](https://github.com/Scryfish/moba-project/blob/master/src/character/ICharacter.lua))
 
 ```lua
 local SubClass = {}
