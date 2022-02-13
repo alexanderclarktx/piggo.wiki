@@ -1,5 +1,3 @@
-## Lua
-
 ### styling rules
 
 ```
