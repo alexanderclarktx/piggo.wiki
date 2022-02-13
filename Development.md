@@ -21,9 +21,9 @@ local a = "a" -- locally scoped variable (later attached to instance)
 
 function MyClass.new(constructorArg)
     return {
-        constructorArg = constructorArg, -- attach constructor argument to the instance
         update = update, draw = draw, -- attach instance methods
-        varA = "a", varNil = nil, -- attach member variables
+        memberVar = constructorArg, -- attach constructorArg as member variable
+        varA = "a", varNil = nil, -- initialize member variables
     }
 end
 
