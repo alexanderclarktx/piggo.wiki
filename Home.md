@@ -1,1 +1,1 @@
-Welcome to the moba-project wiki!
+piggo wiki
