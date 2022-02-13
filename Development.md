@@ -15,9 +15,9 @@ classes (files which create instance objects)
 ```lua
 local MyClass = {} -- this class is a table
 
-local update, draw -- locally scoped methods (later attached to instance)
+local update, draw -- locally (file) scoped methods (later attached to instance)
 
-local a = "a" -- locally scoped variable (later attached to instance)
+local a = "a" -- locally (file) scoped variable
 
 function MyClass.new(constructorArg)
     return {
