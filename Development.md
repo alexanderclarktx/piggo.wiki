@@ -1,15 +1,17 @@
-## Code Styling
+## Lua
+
+### styling rules
 
 ```
 indentation is 4 spaces
 ```
 
-## OO in Lua
+### OO in Lua
 Lua has no built in inheritance model, but there are a few ways it can be emulated
 
 I've decided against using an OOP library -- instead I use these patterns
 
-### classes
+#### classes
 classes (files which create instance objects)
 
 ```lua
@@ -34,7 +36,7 @@ function draw(self) end -- called like: myClass:draw()
 return MyClass -- export class table, only callable method is MyClass.new
 ```
 
-### pseudo inheritance
+#### pseudo inheritance
 
 some classes are written using pseudo inheritance (see [Minion.lua](https://github.com/Scryfish/moba-project/blob/master/src/character/Minion.lua) and [ICharacter.lua](https://github.com/Scryfish/moba-project/blob/master/src/character/ICharacter.lua))
 
